@@ -1,6 +1,6 @@
 ### GitHub Flow
 
-GitHub Flow is a practical and agile flow used in small teams for organizing  their branch ramification. This flow can be used in any software project who wants to be aligned with DevOps and CI/CD.
+This is a flow based on GitHub Flow is a practical and agile flow used in small teams for organizing  their branch ramification. This flow can be used in any software project who wants to be aligned with DevOps and CI/CD.
 
 The flow works with two types of branches: the main/master and tasks branches.
 * Main/Master
