@@ -6,6 +6,8 @@ O fluxo trabalha com dois tipos de branches: a branch principal (main/master) e 
 * Branch Principal (Main/Master)
 * Nome da Tarefa
 
+![](https://cdn.discordapp.com/attachments/337358704997564428/1153369685048442920/image.png)
+
 As branches de tarefas são criadas a partir da branch principal. Uma vez que o trabalho esteja concluído, é criada uma solicitação de pull request para mesclar com a branch principal. Essa solicitação de pull request é revisada por meio das ações do GitHub e por outra pessoa na equipe. Se tudo estiver correto, a mesclagem é realizada e a branch da tarefa é excluída.
 
 Rastreamento de Problemas
