@@ -1,3 +1,5 @@
+# 💻 Issue Tracking
+
 Conforme estabelecido na política de "Issue Tracking" com rastreamento bidirecional, é requisitado que os desenvolvedores sigam essa diretriz em todos os commits realizados no projeto.
 
 O "Issue Tracking", também referido como controle de problemas, é um processo empregado para registrar, gerenciar e monitorar questões ou desafios que surgem durante o desenvolvimento de um projeto de software ou em outras áreas de atuação. Essas questões podem abranger desde falhas, requisições de funcionalidades, aprimoramentos, até tarefas e outros tipos de desafios ou obrigações a serem resolvidas.
