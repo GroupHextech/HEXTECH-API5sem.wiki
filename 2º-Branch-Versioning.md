@@ -1,15 +1,42 @@
 # 🚦Branch Versioning
 
+No repositório referente a task a ser desenvolvida, acesse a aba "Issues".
+<br><br>
+![1](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/65624c59-4d02-4fb4-9cc1-c3f684d54ef4)
+<br><br>
+Escolha a task a ser desenvolvida, se você ela já estiver atribuída a você no zube, aparecerá uma miniatura da sua foto de perfil ao lado da task.
+<br><br>
+![2](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/91532b73-cd98-47e5-9eeb-0db140d7d3f7)
+<br><br>
+Ao lado direito da sua tela, haverá um campo em destaque "Create a Branch", acesse-o.
+<br><br>
+![3](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/cbbc7f9a-d15b-4757-9f56-64693065b07e)
+<br><br>
+Clique em "Change Branch Source".
+<br><br>
+![4](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/b2c5a55c-0f91-4324-90c1-bdf566d72d82)
+<br><br>
+Uma área nova será aberta, interaja com ela e escolha a branch em que você está desenvolvendo, em caso de falta da branch da sprint atual crie uma com base na Main com o nome da Sprint atual e comunique o time.
+<br><br>
+![5](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/f6d2f62b-3084-4727-b08d-c0cc75df352c)
+<br><br>
+Clique em Create Branch, a partir de agora é apenas tratar como uma branch comum.
+<br><br>
+![6](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/dcfe4fff-cdc4-4d5a-8982-069d6a3cd362)
+<br><br>
+
+
 Supervisionar o controle de versões de branch é uma prática vital para a criação de software em ambientes colaborativos, e o GitHub é uma plataforma de hospedagem de código-fonte que dispõe de recursos para gerir esse procedimento. O GitHub possibilita a criação de novas branch a partir da branch principal, permitindo a realização de modificações e, posteriormente, a integração dessas alterações de volta a branch principal quando estiverem concluídas.
 
 ### Fluxo do GitHub
 
 Este é um fluxo baseado no GitHub Flow e é um fluxo prático e ágil utilizado em pequenas equipes para organizar a ramificação de suas branchs. Este fluxo pode ser utilizado em qualquer projeto de software que queira estar alinhado com DevOps e CI/CD.
 
-O fluxo funciona com dois tipos de branchs: as branchs principal/mestre e as branchs de tarefas.
+O fluxo funciona com três tipos de branchs: as branchs principal/mestre, as branchs Sprint/Develop e as branchs de tarefas.
 * Principal/Mestre
 * Nome da tarefa
+![flow](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/9ac1ba79-777a-484d-89f8-9e3d27e91ef7)
 
-![](https://cdn.discordapp.com/attachments/337358704997564428/1153369685048442920/image.png)
 
-As tarefas são criadas a partir do branch principal, assim que o trabalho é finalizado é feito um pull request para mesclar com o principal, esse pull request é revisado para ações do github e de outra pessoa da equipe, se estiver tudo ok o merge é feito e a tarefa filial é excluída.
+
+A branch da Sprint é criada com base na Main no inicio de cada Sprint e deve ser mergeada no fim de cada Sprint, as branchs de tasks devem ser criadas com base na branch da Sprint em desenvolvimento.
