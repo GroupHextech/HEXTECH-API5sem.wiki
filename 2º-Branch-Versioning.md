@@ -33,9 +33,7 @@ Supervisionar o controle de versões de branch é uma prática vital para a cria
 Este é um fluxo baseado no GitHub Flow e é um fluxo prático e ágil utilizado em pequenas equipes para organizar a ramificação de suas branchs. Este fluxo pode ser utilizado em qualquer projeto de software que queira estar alinhado com DevOps e CI/CD.
 
 O fluxo funciona com três tipos de branchs: as branchs principal/mestre, as branchs Sprint/Develop e as branchs de tarefas.
-* Principal/Mestre
-* Sprint Branch
-* Nome da tarefa
+
 ![flow](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/9ac1ba79-777a-484d-89f8-9e3d27e91ef7)
 
 
