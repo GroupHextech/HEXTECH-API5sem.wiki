@@ -39,3 +39,4 @@ O fluxo funciona com três tipos de branchs: as branchs principal/mestre, as bra
 
 
 A branch da Sprint é criada com base na Main no inicio de cada Sprint e deve ser mergeada no fim de cada Sprint, as branchs de tasks devem ser criadas com base na branch da Sprint em desenvolvimento.
+![Captura de tela 2023-11-27 150944](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/7e76e01a-15b7-463b-8719-e44434a5b6b4)
