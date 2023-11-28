@@ -2,8 +2,9 @@
 
 
 Supervisionar o controle de versões de branch é uma prática vital para a criação de software em ambientes colaborativos, e o GitHub é uma plataforma de hospedagem de código-fonte que dispõe de recursos para gerir esse procedimento. O GitHub possibilita a criação de novas branch a partir da branch principal, permitindo a realização de modificações e, posteriormente, a integração dessas alterações de volta a branch principal
+quando estiverem concluídas.
 ![Captura de tela 2023-11-27 221246](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/eede4032-3f42-4ef3-b7ea-343bb02455c8)
- quando estiverem concluídas.
+
 
 ### Fluxo do GitHub
 
