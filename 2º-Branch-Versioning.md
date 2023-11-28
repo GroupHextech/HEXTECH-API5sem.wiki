@@ -1,5 +1,38 @@
 # 🚦Branch Versioning
 
+
+Supervisionar o controle de versões de branch é uma prática vital para a criação de software em ambientes colaborativos, e o GitHub é uma plataforma de hospedagem de código-fonte que dispõe de recursos para gerir esse procedimento. O GitHub possibilita a criação de novas branch a partir da branch principal, permitindo a realização de modificações e, posteriormente, a integração dessas alterações de volta a branch principal quando estiverem concluídas.
+
+### Fluxo do GitHub
+![Captura de tela 2023-11-27 211745](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/12a1460e-3a96-44c7-b69c-7947854d7993)
+
+Este é um fluxo baseado no GitHub Flow e é um fluxo prático e ágil utilizado em pequenas e grandes equipes para organizar a ramificação de suas branchs. Este fluxo pode ser utilizado em qualquer projeto de software que queira estar alinhado com DevOps e CI/CD.
+
+O fluxo funciona com quatro tipos de branchs: as branchs principal/mestre, as branchs de Hotfix, as branchs Sprint/Develop e as branchs de tarefas.
+
+***
+
+### Main
+A branch responsável por armazenar o trabalho já finalizado, não deve receber commits durante o decorrer da sprint.
+
+
+***
+
+### Hotfix
+Hotfix é um tipo de branch para resolver problemas que podem vir acontecer na "Main", deve ser aberta e resolver algum Bug específico e efetuar o merge para a Main.
+
+***
+
+### Sprint
+Branch com base na "Main" a qual deve receber o merge de todas a Features finalizadas da Sprint, deve realizar o Merge ao final de cada entrega.
+
+***
+
+### Feature
+Onde é desenvolvido o código de cada Feature, deve ser realizado o merge na Sprint Branch ao finalizar o desenvolvimento e fechar a mesma.
+
+***
+
 No repositório referente a task a ser desenvolvida, acesse a aba "Issues".
 <br><br>
 ![1](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/65624c59-4d02-4fb4-9cc1-c3f684d54ef4)
@@ -25,18 +58,3 @@ Clique em Create Branch, a partir de agora é apenas tratar como uma branch comu
 ![6](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/dcfe4fff-cdc4-4d5a-8982-069d6a3cd362)
 <br><br>
 
-
-Supervisionar o controle de versões de branch é uma prática vital para a criação de software em ambientes colaborativos, e o GitHub é uma plataforma de hospedagem de código-fonte que dispõe de recursos para gerir esse procedimento. O GitHub possibilita a criação de novas branch a partir da branch principal, permitindo a realização de modificações e, posteriormente, a integração dessas alterações de volta a branch principal quando estiverem concluídas.
-
-### Fluxo do GitHub
-
-Este é um fluxo baseado no GitHub Flow e é um fluxo prático e ágil utilizado em pequenas equipes para organizar a ramificação de suas branchs. Este fluxo pode ser utilizado em qualquer projeto de software que queira estar alinhado com DevOps e CI/CD.
-
-O fluxo funciona com três tipos de branchs: as branchs principal/mestre, as branchs Sprint/Develop e as branchs de tarefas.
-
-![flow](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/9ac1ba79-777a-484d-89f8-9e3d27e91ef7)
-
-
-
-A branch da Sprint é criada com base na Main no inicio de cada Sprint e deve ser mergeada no fim de cada Sprint, as branchs de tasks devem ser criadas com base na branch da Sprint em desenvolvimento.
-![Captura de tela 2023-11-27 150944](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/7e76e01a-15b7-463b-8719-e44434a5b6b4)
