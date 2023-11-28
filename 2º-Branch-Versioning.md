@@ -1,10 +1,11 @@
 # 🚦Branch Versioning
 
 
-Supervisionar o controle de versões de branch é uma prática vital para a criação de software em ambientes colaborativos, e o GitHub é uma plataforma de hospedagem de código-fonte que dispõe de recursos para gerir esse procedimento. O GitHub possibilita a criação de novas branch a partir da branch principal, permitindo a realização de modificações e, posteriormente, a integração dessas alterações de volta a branch principal quando estiverem concluídas.
+Supervisionar o controle de versões de branch é uma prática vital para a criação de software em ambientes colaborativos, e o GitHub é uma plataforma de hospedagem de código-fonte que dispõe de recursos para gerir esse procedimento. O GitHub possibilita a criação de novas branch a partir da branch principal, permitindo a realização de modificações e, posteriormente, a integração dessas alterações de volta a branch principal
+![Captura de tela 2023-11-27 221246](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/eede4032-3f42-4ef3-b7ea-343bb02455c8)
+ quando estiverem concluídas.
 
 ### Fluxo do GitHub
-![Captura de tela 2023-11-27 211745](https://github.com/GroupHextech/HEXTECH-API5sem/assets/89882058/12a1460e-3a96-44c7-b69c-7947854d7993)
 
 Este é um fluxo baseado no GitHub Flow e é um fluxo prático e ágil utilizado em pequenas e grandes equipes para organizar a ramificação de suas branchs. Este fluxo pode ser utilizado em qualquer projeto de software que queira estar alinhado com DevOps e CI/CD.
 
