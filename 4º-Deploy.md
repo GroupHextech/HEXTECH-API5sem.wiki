@@ -1,4 +1,4 @@
-## Deploy do Front end
+## 🚀 Deploy do Front end
 
 ```yaml
 # Simple workflow for deploying static content to GitHub Pages
