@@ -72,3 +72,73 @@ Como o Front end é um projeto **Vite**, para implementarmos um site estático u
 - GitHub Page: https://grouphextech.github.io/api5-frontend/
 
 Nas configurações do GitHub Pages, nas definições do repositório, escolhemos a fonte de deployment como "GitHub Actions" e construímos um [fluxo de trabalho](https://github.com/GroupHextech/api5-frontend/blob/main/.github/workflows/deploy.yml) que instale as dependências e construa nosso projeto usando **npm**.
+
+## 🚀 Deploy do Back end
+
+Main
+```
+name: Deploy
+on:
+  pull_request:
+    branches:
+      - main
+    types: [closed]
+jobs:
+  build:
+    name: Build
+    if: ${{ github.event.pull_request.merged }}
+    runs-on: ubuntu-latest
+    steps: 
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: SSH and Deploy
+      uses: appleboy/ssh-action@master
+      with:
+        host: ${{ secrets.SSH_HOST }}
+        username: ${{ secrets.SSH_USER }}
+        key: ${{ secrets.SSH_KEY }}
+        script: |
+          cd /home/opc
+          sh start_app.sh 
+          cd /home/opc/api5-backend/cloudKitchen
+          git checkout main
+          git pull origin main
+          mvn clean package
+          cd target
+          nohup java -jar cloudKitchen-0.0.1-SNAPSHOT.jar > application.log 2>&1 &
+```
+
+Sprint
+```
+name: Deploy
+on:
+  pull_request:
+    branches:
+      - main
+    types: [closed]
+jobs:
+  build:
+    name: Build
+    if: ${{ github.event.pull_request.merged }}
+    runs-on: ubuntu-latest
+    steps: 
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: SSH and Deploy
+      uses: appleboy/ssh-action@master
+      with:
+        host: ${{ secrets.SSH_HOST }}
+        username: ${{ secrets.SSH_USER }}
+        key: ${{ secrets.SSH_KEY }}
+        script: |
+          cd /home/opc
+          sh start_app.sh 
+          cd /home/opc/api5-backend/cloudKitchen
+          git pull origin Sprint-4
+          git pull origin Sprint-4
+          mvn clean package
+          cd target
+          nohup java -jar cloudKitchen-0.0.1-SNAPSHOT.jar > application.log 2>&1 &
+```
