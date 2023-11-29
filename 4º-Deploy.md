@@ -76,7 +76,7 @@ Nas configurações do GitHub Pages, nas definições do repositório, escolhemo
 ## 🚀 Deploy do Back end
 
 Main
-```
+```yaml
 name: Deploy
 on:
   pull_request:
@@ -108,9 +108,10 @@ jobs:
           cd target
           nohup java -jar cloudKitchen-0.0.1-SNAPSHOT.jar > application.log 2>&1 &
 ```
+O deploy feito com pipeline yaml, quando feito um push para a branch `Sprint-4`, executa de forma automática - em ambiente Linux (Ubuntu)
 
 Sprint
-```
+```yaml
 name: Deploy
 on:
   pull_request:
@@ -142,3 +143,6 @@ jobs:
           cd target
           nohup java -jar cloudKitchen-0.0.1-SNAPSHOT.jar > application.log 2>&1 &
 ```
+O deploy feito com pipeline yaml, quando feito um push para a branch `Sprint-4`, executa de forma automática - em ambiente Linux (Ubuntu)
+
+Os dois deploys selecionam a branch desejada atualizam e rodam a aplicação, em seguida fazem um jar para o CI.
