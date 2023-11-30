@@ -1,3 +1,4 @@
+# CI
 Integração Contínua é uma prática de desenvolvimento de software em que os membros de uma equipe integram seu trabalho com frequência, geralmente diariamente, resultando em várias integrações por dia. Cada integração é verificada por meio de uma compilação automatizada (incluindo testes) para detectar erros de integração o mais rápido possível. Muitas equipes percebem que essa abordagem leva a problemas de integração significativamente reduzidos e permite o desenvolvimento mais rápido de software coeso.
 
 
