@@ -22,19 +22,14 @@ Para realizar o QA, utilizamos a ferramenta SonarCloud, que é um serviço em nu
 
 * Depois de concluído, você pode importar organizações de sua conta de serviço de repositório para sua conta SonarCloud e, em seguida, importar repositórios dessas organizações. Cada organização importada torna-se uma organização SonarCloud e cada repositório importado torna-se um projeto SonarCloud.
 
+![image](https://github.com/GroupHextech/HEXTECH-API5sem/assets/67070670/81368fc9-0899-4205-8654-5c5233ff0cb2)
+
 ***
 
 ### Funcionalidades do SonarCloud
 
 SonarCloud é capaz de identificar problemas e pontos de acesso de segurança em seu código. Eles são projetados para minimizar o número de falsos positivos, portanto, se o SonarCloud identificar um problema, certamente é algo que deve ser corrigido.
 
-Os problemas são agrupados em três tipos no SonarCloud:
-
-* Código: são características do código que, embora não impeçam o bom funcionamento do programa, podem indicar problemas mais profundos, que afetam negativamente a manutenibilidade do código.
-
-* Bugs: Erros no código que podem impedir que o programa funcione conforme o esperado. Eles afetam a confiabilidade do código.
-
-* Vulnerabilidades: são problemas no código que podem ser explorados por pessoas mal-intencionadas para comprometer a segurança da aplicação.
+![image](https://github.com/GroupHextech/HEXTECH-API5sem/assets/67070670/ba4af6fb-d31b-4934-a015-3d28ab895d0f)
 
 Esta ferramenta foi projetada para ser integrada ao processo de desenvolvimento de software. Para intervir e evitar que problemas cheguem à produção, funciona em três locais distintos: o editor, o pull request e a base de código. Após a conclusão, os resultados da verificação são enviados automaticamente, onde são processados ​​e disponibilizados no dashboard. Lá o usuário encontrará todos os resultados dos códigos analisados ​​em seus repositórios. Você pode até classificar e filtrar os resultados de acordo com uma ampla variedade de critérios para obter uma imagem clara do estado do seu código.
-
